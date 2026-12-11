@@ -10,7 +10,7 @@
 #   GITHUB_RAW_BASE      Root URL for raw files in the repository (a default is built in; usually no need to set manually)
 
 # ---- Remote bootstrap (refreshes the Python script when run via curl|bash) ----
-GITHUB_RAW_BASE="${GITHUB_RAW_BASE:-https://raw.githubusercontent.com/wokiiii2025/Vastai/main}"
+GITHUB_RAW_BASE="${GITHUB_RAW_BASE:-https://raw.githubusercontent.com/sanerone695/vastai/main}"
 SCRIPT_SOURCE="${BASH_SOURCE[0]:-$0}"
 IS_REMOTE_BOOTSTRAP=0
 if [[ "$SCRIPT_SOURCE" == /dev/fd/* ]] || [[ "$SCRIPT_SOURCE" == bash ]] || [[ "$SCRIPT_SOURCE" == /proc/self/fd/* ]]; then
